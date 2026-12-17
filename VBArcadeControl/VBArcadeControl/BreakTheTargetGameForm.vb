@@ -1,4 +1,5 @@
 ﻿Imports System.Net.Sockets
+Imports System.Runtime.Remoting.Contexts
 
 Public Class BreakTheTargetGameForm
     Private WithEvents BreakTheTargetsCOM As UARTController
@@ -195,6 +196,7 @@ Public Class BreakTheTargetGameForm
         P2PictureBox.Image = My.Resources.AIcon
         ShootOutTimer.Interval = 5000
         alreadyLost = False
+
     End Sub
 
 
@@ -276,9 +278,15 @@ Public Class BreakTheTargetGameForm
 
         GamePickerForm.Show()
         Me.Hide()
+
     End Sub
 
     Private Sub ResetButton_Click(sender As Object, e As EventArgs) Handles ResetButton.Click
-        Reset()
+        If MsgBox("Would you like to reset the Entire Program?", MsgBoxStyle.YesNo) = MsgBoxResult.Yes Then
+            Application.Restart()
+            Me.Refresh()
+            'ElseIf MsgBox("Would you like to reset Break The Targets?", MsgBoxStyle.YesNo) = MsgBoxResult.Yes Then
+            'Reset()
+        End If
     End Sub
 End Class

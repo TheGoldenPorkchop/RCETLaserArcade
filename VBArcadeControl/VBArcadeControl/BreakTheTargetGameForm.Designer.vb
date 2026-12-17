@@ -62,11 +62,11 @@ Partial Class BreakTheTargetGameForm
         Me.PointsTextBox = New System.Windows.Forms.TextBox()
         Me.Label3 = New System.Windows.Forms.Label()
         Me.TargetTextBox = New System.Windows.Forms.TextBox()
-        Me.ConstantReadTimer = New System.Windows.Forms.Timer(Me.components)
-        Me.ShootOutTimer = New System.Windows.Forms.Timer(Me.components)
         Me.P2PictureBox = New System.Windows.Forms.PictureBox()
         Me.P1PointsTextBox = New System.Windows.Forms.TextBox()
         Me.P2PointsTextBox = New System.Windows.Forms.TextBox()
+        Me.ConstantReadTimer = New System.Windows.Forms.Timer(Me.components)
+        Me.ShootOutTimer = New System.Windows.Forms.Timer(Me.components)
         Me.TableLayoutPanel1.SuspendLayout()
         CType(Me.PictureBox1, System.ComponentModel.ISupportInitialize).BeginInit()
         CType(Me.PictureBox25, System.ComponentModel.ISupportInitialize).BeginInit()
@@ -663,14 +663,6 @@ Partial Class BreakTheTargetGameForm
         Me.TargetTextBox.TabIndex = 18
         Me.TargetTextBox.TextAlign = System.Windows.Forms.HorizontalAlignment.Center
         '
-        'ConstantReadTimer
-        '
-        Me.ConstantReadTimer.Interval = 200
-        '
-        'ShootOutTimer
-        '
-        Me.ShootOutTimer.Interval = 5000
-        '
         'P2PictureBox
         '
         Me.P2PictureBox.Anchor = CType((((System.Windows.Forms.AnchorStyles.Top Or System.Windows.Forms.AnchorStyles.Bottom) _
@@ -713,6 +705,14 @@ Partial Class BreakTheTargetGameForm
         Me.P2PointsTextBox.TabIndex = 21
         Me.P2PointsTextBox.Text = "0"
         Me.P2PointsTextBox.Visible = False
+        '
+        'ConstantReadTimer
+        '
+        Me.ConstantReadTimer.Interval = 200
+        '
+        'ShootOutTimer
+        '
+        Me.ShootOutTimer.Interval = 5000
         '
         'BreakTheTargetGameForm
         '
